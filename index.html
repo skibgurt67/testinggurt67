@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information & Application</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff; /* White background */
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #6a0dad; /* Purple accent */
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 1rem;
+        }
+
+        nav a {
+            color: #e5ccff; /* Light purple */
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .info-section {
+            margin-bottom: 4rem;
+        }
+
+        h2 {
+            color: #6a0dad;
+            border-bottom: 2px solid #f2e6ff;
+            padding-bottom: 0.5rem;
+        }
+
+        .application-section {
+            background-color: #fbf7ff; /* Very light purple background */
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid #e5ccff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            font-weight: bold;
+            color: #4a097a;
+            margin-bottom: 0.5rem;
+        }
+
+        input, textarea {
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #6a0dad;
+            outline: none;
+            box-shadow: 0 0 5px rgba(106, 13, 173, 0.3);
+        }
+
+        button {
+            background-color: #6a0dad;
+            color: white;
+            padding: 1rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #4a097a;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Imperial Guard Of Octavium</h1>
+        <nav>
+            <a href="#info">Information</a>
+            <a href="https://discord.gg/M7FSU5T6">Apply Now</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="info" class="info-section">
+            <h2>About the Program</h2>
+            <p>Octavium goyslop div that does nothing but assyrian larps like his life depends on it.</p>
+            <p>Apply below for fuhrer mommy efren to allow u inside.</p>
+        </section>
+
+        <section id="apply" class="application-section">
+            <h2>Submit Your Application</h2>
+            <p>Fill out the form below to apply. Your responses will be recorded securely.</p>
+            
+            <form action="https://script.google.com/macros/s/AKfycbzHuPiIQrABNrBPzPeSpKDbSZvQpLbf2I3I0m3mIrfU9bvQmbmrOnVrUv3d6XOyjf0JGQ/exec" method="POST">
+                
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Efren Goy" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="mommytruespsart@octavium.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Why do you want to join?</label>
+                    <textarea id="reason" name="reason" rows="5" placeholder="Lorem ipsum dolor sit amet..." required></textarea>
+                </div>
+
+                <button type="submit">Submit Application</button>
+            </form>
+        </section>
+    </div>
+
+</body>
+</html>
